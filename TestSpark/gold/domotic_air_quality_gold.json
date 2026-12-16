@@ -1,8 +1,0 @@
-{
-    "device_type": "AIR_QUALITY",
-    "total_measurements": 1055,
-    "avg_co2_level": 22.79829383886256,
-    "min_co2_level": 18.0,
-    "max_co2_level": 28.0,
-    "avg_particle_level": 24.899431279620853
-}

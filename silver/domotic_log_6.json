@@ -1,0 +1,7 @@
+{
+    "device_type": "THERMOSTAT",
+    "measurements": {
+        "temperature": 19.0,
+        "humidity": 65.7
+    }
+}

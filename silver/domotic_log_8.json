@@ -1,0 +1,7 @@
+{
+    "device_type": "AIR_QUALITY",
+    "measurements": {
+        "co2_level": 25.2,
+        "particle_level": 42.1
+    }
+}
